@@ -36,3 +36,8 @@ Clyde (naranja): persigue de lejos y se aleja cuando está cerca.
 # Editar niveles
 Cada nivel es un archivo de texto: `#` pared, `.` punto, `o` bola especial, `-` puerta de la casa
 de los fantasmas, `P` inicio del jugador, `G` centro de la casa. Todas las filas deben medir lo mismo.
+# Web
+Pagina web con una introducción a nuestro proyecto
+https://code-carnival-showcase.lovable.app/
+<img width="646" height="582" alt="image" src="https://github.com/user-attachments/assets/931a377e-49ea-407f-8b78-09db100a991b" />
+
