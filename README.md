@@ -1,6 +1,8 @@
 # Pac-Man - Proyecto Final IPRO (Grupo 66)
 Videojuego estilo Pac-Man hecho en Python con Pygame.
 Integrantes: Cristian Riaño y Samuel Fonseca. Docente: Zuly Valentina Vargas.
+# <img width="646" height="582" alt="image" src="https://github.com/user-attachments/assets/fe21d5cb-50c5-454d-8da8-357a3409f584" />
+
 # Cómo ejecutarlo
 Instalar Python 3 y la librería gráfica: `pip install pygame`
 Desde esta carpeta: `python main.py`
@@ -39,5 +41,3 @@ de los fantasmas, `P` inicio del jugador, `G` centro de la casa. Todas las filas
 # Web
 Pagina web con una introducción a nuestro proyecto
 https://code-carnival-showcase.lovable.app/
-<img width="646" height="582" alt="image" src="https://github.com/user-attachments/assets/931a377e-49ea-407f-8b78-09db100a991b" />
-
